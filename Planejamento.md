@@ -1,9 +1,9 @@
 ## 1. Introdução
 ### 1.1 Tema
 ### 1.2 Contexto
-O projeto tomado como base para este planejamento é fruto do trabalho conjunto dos alunos das disciplinas de Métodos de Desenvolvimento de Software (MDS) e Gestão de Portfólios e Projetos de Software (GPP) do curso de Engenharia de Software da Faculdade do Gama (FGA) da Universidade de Brasília (UnB). Nele há o desenvolvimento de uma solução de software que busca uma maior eficiência na classificação de risco dos pacientes atendidos pelo Hospital Materno-Infantil de Brasília (HMIB).
+<p align="justify">O projeto tomado como base para este planejamento é fruto do trabalho conjunto dos alunos das disciplinas de Métodos de Desenvolvimento de Software (MDS) e Gestão de Portfólios e Projetos de Software (GPP) do curso de Engenharia de Software da Faculdade do Gama (FGA) da Universidade de Brasília (UnB). Nele há o desenvolvimento de uma solução de software que busca uma maior eficiência na classificação de risco dos pacientes atendidos pelo Hospital Materno-Infantil de Brasília (HMIB).</p>
 ### 1.3 Problema
-O sistema de classificação de risco utilizado atualmente é ineficaz fazendo com que os pacientes sejam incorretamente encaminhados para setores indevidos, fazendo com que o tempo necessário para o atendimento seja maior, o que diminui as chances de cura dos pacientes haja vista a sua vulnerabilidade.
+<p align="justify">O sistema de classificação de risco utilizado atualmente é ineficaz fazendo com que os pacientes sejam incorretamente encaminhados para setores indevidos, fazendo com que o tempo necessário para o atendimento seja maior, o que diminui as chances de cura dos pacientes haja vista a sua vulnerabilidade.</p>
 ## 2. Metodologia
 ### 2.1 Justificativa da Metodologia
 ### 2.2 Objetivos
