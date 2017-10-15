@@ -17,7 +17,7 @@ A Verificação e a Validação são importantes pois produtos de software são 
 # 2- Processo Genérico de Verificação & Validação
 
 
-# 3. Aplicação em Projeto Real
+# 3- Aplicação em Projeto Real
 
 
 # Referências
