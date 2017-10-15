@@ -4,6 +4,7 @@
 |--------|------------------------------------|
 | VV&T | Verificação, Validação e Teste |
 | V&V |  Verificação e Validação        |
+| IEEE | Institute of Electrical and Electronics Engineers PNNL Pacific Northwest National Laboratory |
 
 # 1- Problemática
 
