@@ -33,3 +33,4 @@ Na primeira etapa deste processo é feito o plano do projeto, o que será verifi
 * JINO, Mario; MALDONADO, José Carlos; DELAMARO, Marcio Eduardo. Introdução ao Teste de Software, Ed. Campus, 2007
 * 1012, TM IEEE Standard for Software Verification and Validation
 * MPS.BR-Guia Geral MPS de Gestão de Pessoas:2014 (versão Beta)
+* Ewelton Yoshio; Fabrício Araújo. Verificação e Validação, UNIVERSIDADE FEDERAL DO PARÁ
