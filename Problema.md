@@ -2,8 +2,8 @@
 
 | Acrônimo| Significado |
 |--------|------------------------------------|
-| MDS |métodos de desenvolvimento de software |
-| GPP |gestão de portifólios e projetos de software |
+| MDS |Métodos de Desenvolvimento de Software |
+| GPP |Gestão de Portifólios e Projetos de Software |
 
 # 1- Introdução
 
