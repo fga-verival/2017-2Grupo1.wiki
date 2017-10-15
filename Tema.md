@@ -22,7 +22,7 @@ Este modelo genérico não são descrições definitivas do nosso projeto. Serã
 Este modelo foi escolhido inicialmente pelo fato de que quando uma empresa/projeto evolui dentro dos níveis do MPS, fica garantido que o processo de software, e por consequência o software, tem sua qualidade aumentada, tanto quanto nas atividades da empresa e na qualidade do trabalho. 
 
 
-![](https://i.imgur.com/L7p7KYk.jpg)
+![](https://i.imgur.com/LXxasHW.jpg)
 
 Na primeira etapa deste processo é feito o plano do projeto, o que será verificado e o que será validado, definindo também suas diretrizes. Na segunda etapa é feito o estabelecimento do cronograma, definição de papéis, definição dos métodos(estáticos ou dinâmicos) a serem utilizados e os materiais de apoio. No terceiro processo será feita a definição de critérios, definição de procedimentos e também a preparação de um ambiente, definindo infra-estrutura, software e hardware. No quarto processo ocorre a realização das atividades conforme planejado nos processos anteriores. Apos isso, no quinto processos é feita a aplicação dos critérios e o registro dos possíveis defeitos e problemas. No sexto processo ocorre o acompanhamento e a análise dos resultados, podendo também relatar os resultados aos interessados. É nessa etapa que deverá ser feita uma análise, confirmando que os critérios definidos foram satisfeitos, se as ações corretivas foram executadas e por se esses resultados obtidos permitem a aprovação do artefato. E no último processo, testar o artefato em um ambiente real, verificando se realmente os problemas foram corrigidos, conseguindo por fim a aprovação do cliente.
  
