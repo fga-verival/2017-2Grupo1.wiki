@@ -17,6 +17,13 @@ A Verificação e a Validação são importantes pois produtos de software são 
 
 # 2- Processo Genérico de Verificação & Validação
 
+Este modelo genéricos não são descrições definitivas do nosso projeto. Serão abstrações do processo que podem ser ampliados e adaptados para criar processos mais específicos de acordo com a evolução do trabalho no decorrer da disciplina. E inicialmente, foi adotado como processo Genérico os processos do Nível D do MR-MPS-SW, onde a organização é largamente definida.
+
+Este modelo foi escolhido inicialmente pelo fato de que quando uma empresa/projeto evolui dentro dos níveis do MPS, fica garantido que o processo de software, e por consequência o software, tem sua qualidade aumentada, tanto quanto nas atividades da empresa e na qualidade do trabalho. 
+
+
+![](https://i.imgur.com/L7p7KYk.jpg)
+
 
 # 3- Aplicação em Projeto Real
 
@@ -24,3 +31,4 @@ A Verificação e a Validação são importantes pois produtos de software são 
 # Referências
 * JINO, Mario; MALDONADO, José Carlos; DELAMARO, Marcio Eduardo. Introdução ao Teste de Software, Ed. Campus, 2007
 * 1012, TM IEEE Standard for Software Verification and Validation
+* MPS.BR-Guia Geral MPS de Gestão de Pessoas:2014 (versão Beta)
