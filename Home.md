@@ -6,7 +6,7 @@
 |:----:|:---------:|:------:|
 | Caio Gabriel Araújo Medeiros |  15/0007329| [CaioGabrielAraujo](https://github.com/CaioGabrielAraujo) |
 | Gustavo Moreira Nascimento Araujo | 11/0061250 | [gustavonascimento](https://github.com/gustavonascimento) |
-| João Pedro de Lima | 14/0145826 | [jplpereira](https://github.com/jplpereira)|
+| João Pedro de Lima Pereira | 14/0145826 | [jplpereira](https://github.com/jplpereira)|
 | Marco Antonio Kuroiva | 16/0160464 | [MarcoRLK](https://github.com/MarcoRLK) |
 | Marcelo Cristiano Araujo Silva | 13/0143901 | [marceloabk](https://github.com/marceloabk) |
 | Ulysses Lara | 13/0136026 | [ulyssesBML](https://github.com/ulyssesBML) |
