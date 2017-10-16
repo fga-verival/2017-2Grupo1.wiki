@@ -14,16 +14,18 @@
 <h2>4. Proposta de solução</h2>
 <p align="justify">Criação de um guia para minimizar os problemas enfrentados pelos alunos da disciplina de Métodos de Desenvolvimento de Software com relação aos testes e a qualidade do software.</p>
 <h2>5. Artefatos</h2>
-<h3>5.1 Artefatos da ferramenta</h3>
+<h3>5.1 Guia de Boas Práticas</h3>
 <h3>5.2 Artefatos da Revisão Técnica Formal</h3>
 <h4>5.2.1 Checklist Categorizada</h4>
 <h4>5.2.2 Relatório</h4>
 <h2>6. Geração dos artefatos</h2>
-<h3>6.1. Processo do Checklist</h3>
-<h3>6.2. Processo do Relatório</h3>
+<h3>6.1. Processo do Guia de Boas Práticas</h3>
+<h3>6.2. Processo do Checklist</h3>
+<h3>6.3. Processo do Relatório</h3>
 <h2>7. Referencial teórico</h2>
 <h2>8. Referências</h2>
 <ul>
 <li>ELLIOTT, J. La investigación-acción en educación. 3. ed. Madrid: Morata, 1997</li>
+<li>KEMMIS, S.; MCTAGGART, R. Como planificar la investigación-acción. Barcelona: Editorial Alertes, 1988</li>
 <li>THIOLLENT, M. Metodologia da pesquisa-ação. 11a. Ed. São Paulo: Cortez, 2002</li>
 </ul>
