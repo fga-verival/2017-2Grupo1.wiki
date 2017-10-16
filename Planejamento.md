@@ -12,6 +12,7 @@
 <h3>2.2 Objetivo</h3>
 <p align="justify">Minimizar os problemas enfrentados pelos alunos da disciplina de Métodos de Desenvolvimento de Software causados pela falta de tempo e inexperiência.</p>
 <h2>3. Questões de pesquisa</h2>
+
 <h2>4. Proposta de solução</h2>
 <p align="justify">Criação de um guia para minimizar os problemas enfrentados pelos alunos da disciplina de Métodos de Desenvolvimento de Software com relação aos testes e a qualidade do software.</p>
 <h2>5. Artefatos</h2>
@@ -23,8 +24,7 @@
 <h3>6.1. Processo do Guia de Boas Práticas</h3>
 <h3>6.2. Processo do Checklist</h3>
 <h3>6.3. Processo do Relatório</h3>
-<h2>7. Referencial teórico</h2>
-<h2>8. Referências</h2>
+<h2>7. Referências</h2>
 <ul>
 <li>ELLIOTT, J. La investigación-acción en educación. 3. ed. Madrid: Morata, 1997</li>
 <li>KEMMIS, S.; MCTAGGART, R. Como planificar la investigación-acción. Barcelona: Editorial Alertes, 1988</li>
