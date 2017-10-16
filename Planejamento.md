@@ -5,8 +5,9 @@
 <h3>1.3 Problema</h3>
 <p align="justify">O sistema de classificação de risco utilizado atualmente é ineficaz fazendo com que os pacientes sejam incorretamente encaminhados para setores indevidos, fazendo com que o tempo necessário para o atendimento seja maior, o que diminui as chances de cura dos pacientes haja vista a sua vulnerabilidade.</p>
 <h2>2. Metodologia</h2>
-<p align="justify">A metodologia utilizada no desenvolvimento deste trabalho será a pesquisa-ação, em que, segundo Thiollent, "os pesquisadores em educação estariam em condição de produzir informações e conhecimentos de uso mais efetivo, inclusive ao nível pedagógico”. Ainda segundo Kemmis e Mc Taggart (1988, apud ELIA e SAMPAIO, 2001, p.248), > Pesquisa-ação é uma forma de investigação baseada em uma autorreflexão coletiva empreendida pelos participantes de um grupo social de maneira a melhorar a racionalidade e a justiça de suas próprias práticas sociais e educacionais, como também o seu entendimento dessas práticas e de situações onde essas práticas acontecem. A abordagem é de uma pesquisa-ação apenas quando ela é colaborativa...</p>
+<p align="justify">A metodologia utilizada no desenvolvimento deste trabalho será a pesquisa-ação, em que, segundo Thiollent (2002, apud VAZQUEZ e TONUZ, 2006), "os pesquisadores em educação estariam em condição de produzir informações e conhecimentos de uso mais efetivo, inclusive ao nível pedagógico”. Ainda segundo Kemmis e Mc Taggart (1988, apud ELIA e SAMPAIO, 2001), <blockquote><p align="justify">Pesquisa-ação é uma forma de investigação baseada em uma autorreflexão coletiva empreendida pelos participantes de um grupo social de maneira a melhorar a racionalidade e a justiça de suas próprias práticas sociais e educacionais, como também o seu entendimento dessas práticas e de situações onde essas práticas acontecem. A abordagem é de uma pesquisa-ação apenas quando ela é colaborativa...<\p></blockquote></p>
 <h3>2.1 Justificativa da Metodologia</h3>
+<p align="justify">A pesquisa-ação foi escolhida como metodologia deste trabalho pelo fato de permitir preencher as lacunas entre a teoria e a prática e ampliar as capacidades de compreensão dos professores e suas práticas, por isso favorecendo amplamente as mudanças. (ELLIOTT, 1997)</p>
 <h3>2.2 Objetivo</h3>
 <p align="justify">Minimizar os problemas enfrentados pelos alunos da disciplina de Métodos de Desenvolvimento de Software causados pela falta de tempo e inexperiência.</p>
 <h2>3. Questões de pesquisa</h2>
@@ -22,3 +23,7 @@
 <h3>6.2. Processo do Relatório</h3>
 <h2>7. Referencial teórico</h2>
 <h2>8. Referências</h2>
+<ul>
+<li>ELLIOTT, J. La investigación-acción en educación. 3. ed. Madrid: Morata, 1997</li>
+<li>THIOLLENT, M. Metodologia da pesquisa-ação. 11a. Ed. São Paulo: Cortez, 2002</li>
+</ul>
