@@ -12,6 +12,13 @@
 <h3>2.2 Objetivo</h3>
 <p align="justify">Minimizar os problemas enfrentados pelos alunos da disciplina de Métodos de Desenvolvimento de Software causados pela falta de tempo e inexperiência.</p>
 <h2>3. Questões de pesquisa</h2>
+
+1- É possível mensurar do uso dos Casos de Teste durante o processo de Verificação do projeto?
+
+2- A aplicação do guia de boas práticas é capaz de garantir casos de teste mais efetivos?
+
+3- Qual o nível de impacto do guia de boas práticas nos testes realizados?
+
 <h2>4. Proposta de solução</h2>
 <p align="justify">Criação de um guia para minimizar os problemas enfrentados pelos alunos da disciplina de Métodos de Desenvolvimento de Software com relação aos testes e a qualidade do software.</p>
 <h2>5. Artefatos</h2>
