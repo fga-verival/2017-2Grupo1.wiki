@@ -16,7 +16,7 @@
 ### 1ª Entrega
 
 * [[Wiki|Sumario-Primeira-Entrega]]
-* [[Apresentação]]
+* [Apresentação](https://docs.google.com/presentation/d/1dnNaCYXD2RYXDDF7LAbkXCTG4vuperUTvtmgtpUGaIA/edit?usp=sharing)
 
 ### 2ª Entrega
 
