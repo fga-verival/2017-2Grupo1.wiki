@@ -19,7 +19,7 @@ A Verificação e a Validação são importantes pois produtos de software são 
 
 Este modelo genérico não são descrições definitivas do nosso projeto. Serão abstrações do processo que podem ser ampliados e adaptados para criar processos mais específicos de acordo com a evolução do trabalho no decorrer da disciplina. E inicialmente, foi adotado como processo Genérico os processos do Nível D do MR-MPS-SW, onde a organização é largamente definida.
 
-Este modelo foi escolhido inicialmente pelo fato de que quando uma empresa/projeto evolui dentro dos níveis do MPS, fica garantido que o processo de software, e por consequência o software, tem sua qualidade aumentada, tanto quanto nas atividades da empresa e na qualidade do trabalho. 
+Quando um projeto evolui dentro dos níveis do MPS, fica garantido que o processo de software, e por consequência o software, tem sua qualidade aumentada, tanto quanto nas atividades da empresa e na qualidade do trabalho. 
 
 
 ![](https://i.imgur.com/LXxasHW.jpg)
