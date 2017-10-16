@@ -5,6 +5,7 @@
 <h3>1.3 Problema</h3>
 <p align="justify">O sistema de classificação de risco utilizado atualmente é ineficaz fazendo com que os pacientes sejam incorretamente encaminhados para setores indevidos, fazendo com que o tempo necessário para o atendimento seja maior, o que diminui as chances de cura dos pacientes haja vista a sua vulnerabilidade.</p>
 <h2>2. Metodologia</h2>
+<p align="justify">A metodologia utilizada no desenvolvimento deste trabalho será a pesquisa-ação, em que, segundo Thiollent, "os pesquisadores em educação estariam em condição de produzir informações e conhecimentos de uso mais efetivo, inclusive ao nível pedagógico”. Ainda segundo Kemmis e Mc Taggart (1988, apud ELIA e SAMPAIO, 2001, p.248), > Pesquisa-ação é uma forma de investigação baseada em uma autorreflexão coletiva empreendida pelos participantes de um grupo social de maneira a melhorar a racionalidade e a justiça de suas próprias práticas sociais e educacionais, como também o seu entendimento dessas práticas e de situações onde essas práticas acontecem. A abordagem é de uma pesquisa-ação apenas quando ela é colaborativa...</p>
 <h3>2.1 Justificativa da Metodologia</h3>
 <h3>2.2 Objetivo</h3>
 <p align="justify">Minimizar os problemas enfrentados pelos alunos da disciplina de Métodos de Desenvolvimento de Software causados pela falta de tempo e inexperiência.</p>
