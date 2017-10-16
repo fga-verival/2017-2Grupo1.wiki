@@ -6,12 +6,11 @@
 <p align="justify">O sistema de classificação de risco utilizado atualmente é ineficaz fazendo com que os pacientes sejam incorretamente encaminhados para setores indevidos, fazendo com que o tempo necessário para o atendimento seja maior, o que diminui as chances de cura dos pacientes haja vista a sua vulnerabilidade.</p>
 <h2>2. Metodologia</h2>
 <h3>2.1 Justificativa da Metodologia</h3>
-<h3>2.2 Objetivos</h3>
-<h4>2.2.1 Objetivo geral</h4>
-<h4>2.2.2 Objetivos específicos</h4>
-<h3>2.3 Papéis</h3>
+<h3>2.2 Objetivo</h3>
+<p align="justify">Minimizar os problemas enfrentados pelos alunos da disciplina de Métodos de Desenvolvimento de Software causados pela falta de tempo e inexperiência.</p>
 <h2>3. Questões de pesquisa</h2>
 <h2>4. Proposta de solução</h2>
+<p align="justify">Criação de um guia para minimizar os problemas enfrentados pelos alunos da disciplina de Métodos de Desenvolvimento de Software com relação aos testes e a qualidade do software.</p>
 <h2>5. Artefatos</h2>
 <h3>5.1 Artefatos da ferramenta</h3>
 <h3>5.2 Artefatos da Revisão Técnica Formal</h3>
