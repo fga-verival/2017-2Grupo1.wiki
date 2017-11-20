@@ -12,6 +12,7 @@ Lidar com tais complexidades pode ser uma tarefa difícil, especialmente conside
 
 # 2. Processo
 
+![processo.png](https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo1/imagens/processo.png) 
 	
 ## 2.1 Identificar Problemas
 
