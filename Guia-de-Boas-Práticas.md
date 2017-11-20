@@ -23,10 +23,6 @@ E depois que todo o teste foi executado? É preciso saber se o resultado que obt
 ## Reusabilidade
 Um caso de teste que é reusável traz um imenso valor ao time. Poder reutilizá-lo faz com que se economize tempo criando outros casos de teste. Por isso é importante tentar fazer um caso de teste bem feito, muito valor pode ser agregado a equipe.
 
-## Exemplo de um caso de teste ruim:
-
-## Exemplo de um bom caso de teste:
-
 ## Rastreamento de Defeitos
 Defeitos em um sistema podem ocorrer devido a omissão de informações, ou definições de dados ou comandos. Podem ser de dois tipos - Defeitos do próprio produto ou discordância entre expectativas do cliente/usuário. 
 
