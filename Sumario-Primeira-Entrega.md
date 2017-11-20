@@ -5,5 +5,3 @@
 1. [[Proposta de Solução]]
 1. [[Planejamento]]
 
-
-* [[Apresentação]]
