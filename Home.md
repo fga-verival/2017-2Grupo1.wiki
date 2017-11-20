@@ -24,4 +24,4 @@
 
 * [Guia de Boas Práticas](https://github.com/fga-verival/2017-2Grupo1/wiki/Guia-de-Boas-Pr%C3%A1ticas)
 
-* [[Apresentação]]
+* [Apresentação](https://docs.google.com/presentation/d/1N72X1TBGNn6hVGav3h7RkSOx6jezgSI60JdnIUQQ36c/edit#slide=id.g2882d1af85_0_0)
