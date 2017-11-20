@@ -1,6 +1,6 @@
 <h2>1. Introdução</h2>
 <h3>1.1 Tema</h3>
-<p align="justify"><strong>Pesquisa-ação sobre as boas práticas na construção de uma especificação de casos de teste e a sua implementação e a criação de um guia de boas práticas.</strong></p>
+<p align="justify">A Especificação de casos de teste é fundamental para identificar e corrigir possíveis defeitos ou falhas em produto de software, logo é fundamental possuir uma especificação de casos de teste concisa para que assim o preço do software não possua imprevistos em larga escala.</p>
 <h3>1.2 Contexto</h3>
 <p align="justify">O contexto deste trabalho são os alunos das disciplinas de Métodos de Desenvolvimento de Software (MDS) e Gestão de Portfólios e Projetos de Software (GPP) do curso de Engenharia de Software da Faculdade do Gama (FGA) da Universidade de Brasília (UnB). Nestas disciplinas há o desenvolvimento de soluções de software através das metodologias tradicionais e ágeis aliados aos conhecimentos de gerenciamento de projetos.</p>
 <h3>1.3 Problema</h3>
