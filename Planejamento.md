@@ -10,7 +10,7 @@
 <h3>2.1 Justificativa da Metodologia</h3>
 <p align="justify">A pesquisa-ação foi escolhida como metodologia deste trabalho pelo fato de permitir preencher as lacunas entre a teoria e a prática e ampliar as capacidades de compreensão dos professores e suas práticas, por isso favorecendo amplamente as mudanças. (ELLIOTT, 1997)</p>
 <h3>2.2 Objetivo</h3>
-<p align="justify">Minimizar os problemas enfrentados pelos alunos da disciplina de Métodos de Desenvolvimento de Software causados pela falta de tempo e inexperiência.</p>
+<p align="justify">Confeccionar um guia de boas práticas para minimizar os problemas enfrentados pelos alunos da disciplina de Métodos de Desenvolvimento de Software causados pela falta de tempo e inexperiência.</p>
 <h2>3. Questões de pesquisa</h2>
 
 1- É possível mensurar do uso dos Casos de Teste durante o processo de Verificação do projeto?
