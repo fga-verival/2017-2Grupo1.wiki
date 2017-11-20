@@ -27,7 +27,7 @@ Um caso de teste que é reusável traz um imenso valor ao time. Poder reutilizá
 
 ## Exemplo de um bom caso de teste:
 
-
+## Referências
 
 
 
