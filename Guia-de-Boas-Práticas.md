@@ -28,9 +28,10 @@ Um caso de teste que é reusável traz um imenso valor ao time. Poder reutilizá
 ## Exemplo de um bom caso de teste:
 
 ## Referências
-https://blog.testlodge.com/how-to-write-test-cases-for-software-with-sample/
-https://www.guru99.com/test-case.html
-
+<ul>
+<li>https://blog.testlodge.com/how-to-write-test-cases-for-software-with-sample/
+<li>https://www.guru99.com/test-case.html
+</ul>
 
 
 
